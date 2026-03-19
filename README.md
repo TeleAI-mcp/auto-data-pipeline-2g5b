@@ -1,2 +1,3 @@
-# auto-data-pipeline-2g5b
-Automated issue comment bot repository
+# Auto Data Pipeline 2G5B
+
+Automated issue comment bot repository.
